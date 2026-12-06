@@ -1,0 +1,424 @@
+[
+    {
+        "id": "1ba7c2fa-902a-4d20-9c8d-0dd140899a93",
+        "title": "The Silent Promise",
+        "author": "Demo",
+        "genre": "Romance",
+        "description": "A story of friendship, hidden secrets and unexpected love.",
+        "media_type": "Drama",
+        "total_chapters": 16,
+        "current_progress": 5,
+        "characters": [
+            {
+                "id": "5aaef904-bc40-449b-899a-3418af853016",
+                "name": "yuna",
+                "role": "Protagonist",
+                "description": "A young woman searching for the truth.",
+                "first_chapter": 1,
+                "personality": "kind,brave",
+                "color": "#6E8CA0",
+                "image": "79b2f35c-a5e9-4ff9-84bc-401cfde849c6.jpg"
+            },
+            {
+                "id": "fef2987e-ab3a-40e0-81e0-1c4d4ffa602c",
+                "name": "minho",
+                "role": "Supporting",
+                "description": "Yuna's childhood friend.",
+                "first_chapter": 1,
+                "personality": "loyal",
+                "color": "#6E8CA0",
+                "image": ""
+            },
+            {
+                "id": "1332ec5f-864f-4b5a-9f17-4f188795d816",
+                "name": "jiwon",
+                "role": "Antagonist",
+                "description": "A mysterious rival with hidden secrets.",
+                "first_chapter": 3,
+                "personality": "loyal",
+                "color": "#f84900",
+                "image": ""
+            },
+            {
+                "id": "6e77f1d9-540e-4f84-9f70-919790e46e4e",
+                "name": "hana",
+                "role": "Supporting",
+                "description": "A cheerful friend who supports Yuna.",
+                "first_chapter": 5,
+                "personality": "cheerful",
+                "color": "#19e31d",
+                "image": ""
+            },
+            {
+                "id": "60af62f6-b711-46c6-af28-632240d76d86",
+                "name": "jiho",
+                "role": "Mentor",
+                "description": "A mentor who knows the truth about the past.",
+                "first_chapter": 8,
+                "personality": "wise",
+                "color": "#28cfbe",
+                "image": ""
+            }
+        ],
+        "relationships": [
+            {
+                "id": "b37bcba2-4510-44bd-aa7f-14e1076cac57",
+                "source": "5aaef904-bc40-449b-899a-3418af853016",
+                "target": "fef2987e-ab3a-40e0-81e0-1c4d4ffa602c",
+                "type": "Friend",
+                "chapter": 1,
+                "description": ""
+            },
+            {
+                "id": "11afe00d-5cc3-4d4f-8979-15b60701c195",
+                "source": "5aaef904-bc40-449b-899a-3418af853016",
+                "target": "1332ec5f-864f-4b5a-9f17-4f188795d816",
+                "type": "Rival",
+                "chapter": 3,
+                "description": ""
+            },
+            {
+                "id": "c293ba88-8339-4952-9791-fd14f1236f3c",
+                "source": "5aaef904-bc40-449b-899a-3418af853016",
+                "target": "6e77f1d9-540e-4f84-9f70-919790e46e4e",
+                "type": "Friend",
+                "chapter": 5,
+                "description": ""
+            },
+            {
+                "id": "5e3f1f93-7368-4e11-8135-c9710873dc76",
+                "source": "5aaef904-bc40-449b-899a-3418af853016",
+                "target": "60af62f6-b711-46c6-af28-632240d76d86",
+                "type": "Mentor",
+                "chapter": 8,
+                "description": ""
+            },
+            {
+                "id": "4b91b9b5-141d-4007-b1b8-afef2b3d960e",
+                "source": "5aaef904-bc40-449b-899a-3418af853016",
+                "target": "fef2987e-ab3a-40e0-81e0-1c4d4ffa602c",
+                "type": "Romance",
+                "chapter": 10,
+                "description": ""
+            },
+            {
+                "id": "83d80d18-3c82-4677-9b89-0d2d6c34223d",
+                "source": "5aaef904-bc40-449b-899a-3418af853016",
+                "target": "1332ec5f-864f-4b5a-9f17-4f188795d816",
+                "type": "Ally",
+                "chapter": 12,
+                "description": ""
+            },
+            {
+                "id": "5f6b1ae1-6221-4c48-8e9f-33f42e32da39",
+                "source": "fef2987e-ab3a-40e0-81e0-1c4d4ffa602c",
+                "target": "1332ec5f-864f-4b5a-9f17-4f188795d816",
+                "type": "Enemy",
+                "chapter": 6,
+                "description": ""
+            }
+        ],
+        "events": [
+            {
+                "id": "00b82031-14b9-4836-8ed3-24a773c9fefc",
+                "title": "The first meeting",
+                "chapter": 1,
+                "type": "Meeting",
+                "description": "Yuna meets Minho again after many years."
+            },
+            {
+                "id": "ab0bf4e7-742a-4346-b479-53c10b3d2d4c",
+                "title": "the truth revealed",
+                "chapter": 12,
+                "type": "Important Event",
+                "description": "Yuna finally learns the truth about her past."
+            }
+        ],
+        "cover_image": "data/story_covers/70bec010-8bdc-42b2-aecc-2c12ba85fabc.jpg"
+    },
+    {
+        "id": "99790317-97d5-4822-88f5-3d86b82b7c27",
+        "title": "The Moonlight Kingdom",
+        "author": "Evelyn Hart",
+        "genre": "Fantasy",
+        "description": "A young princess discovers a hidden power that could save her kingdom. With the help of her loyal knight and a mysterious mage, she must uncover the secrets behind an ancient curse.",
+        "media_type": "Book / Novel",
+        "total_chapters": 24,
+        "current_progress": 15,
+        "characters": [
+            {
+                "id": "2d42040a-c698-4560-a1b5-e50f0ab5d688",
+                "name": "Princess Elara",
+                "role": "Protagonist",
+                "description": "",
+                "first_chapter": 1,
+                "personality": "Brave, compassionate",
+                "color": "#6E8CA0",
+                "image": "683eca78-a16f-488d-8eb0-da06a66af773.jpg"
+            },
+            {
+                "id": "6c7c9fa0-7d1d-4734-973a-f2fc58cec82e",
+                "name": "Sir Rowan",
+                "role": "Supporting",
+                "description": "",
+                "first_chapter": 1,
+                "personality": "Loyal, protective",
+                "color": "#6E8CA0",
+                "image": "e236c3de-2d4b-452c-8a86-59807f93de19.jpg"
+            },
+            {
+                "id": "ea5997f2-874f-4482-84ae-34e3629aa31c",
+                "name": "Luna",
+                "role": "Supporting",
+                "description": "",
+                "first_chapter": 3,
+                "personality": "Mysterious, intelligent",
+                "color": "#24c340",
+                "image": "62d41854-e275-4b9c-b54b-d1b06ac840c6.jpg"
+            },
+            {
+                "id": "21ae4f43-fef6-4531-88d6-645a047bfbab",
+                "name": "Prince Adrian",
+                "role": "Supporting",
+                "description": "",
+                "first_chapter": 5,
+                "personality": "Charming,ambitious",
+                "color": "#6E8CA0",
+                "image": "4b1b1a83-a7c7-4bbb-8c4d-47f236d9310d.jpg"
+            },
+            {
+                "id": "b6c39e8e-b656-4302-8e1d-e8b48dffe4ab",
+                "name": "Queen Selene",
+                "role": "Supporting",
+                "description": "",
+                "first_chapter": 7,
+                "personality": "Elegant, secretive",
+                "color": "#dd9815",
+                "image": "6e88715a-567d-4be5-8fc8-937db2f3a326.jpg"
+            },
+            {
+                "id": "3ccde488-e712-4e8f-b827-0211cbea9351",
+                "name": "Lord Varyn",
+                "role": "Antagonist",
+                "description": "",
+                "first_chapter": 10,
+                "personality": "Ruthless, cunning",
+                "color": "#6E8CA0",
+                "image": "d270e346-e6d7-45a2-9bf2-a1019b095bf1.jpg"
+            }
+        ],
+        "relationships": [
+            {
+                "id": "1415f39d-28b3-42dd-a901-5e1c590b0b23",
+                "source": "2d42040a-c698-4560-a1b5-e50f0ab5d688",
+                "target": "6c7c9fa0-7d1d-4734-973a-f2fc58cec82e",
+                "type": "Friend",
+                "chapter": 1,
+                "description": ""
+            },
+            {
+                "id": "4adaa4f0-3a68-4502-9e4b-890e3c6dbd17",
+                "source": "2d42040a-c698-4560-a1b5-e50f0ab5d688",
+                "target": "ea5997f2-874f-4482-84ae-34e3629aa31c",
+                "type": "Ally",
+                "chapter": 3,
+                "description": ""
+            },
+            {
+                "id": "db106cf8-8a21-4888-b6d1-aba3dded56a4",
+                "source": "2d42040a-c698-4560-a1b5-e50f0ab5d688",
+                "target": "21ae4f43-fef6-4531-88d6-645a047bfbab",
+                "type": "Romance",
+                "chapter": 5,
+                "description": ""
+            },
+            {
+                "id": "bfaa6d11-a358-4824-889a-ec7d19ddc03d",
+                "source": "2d42040a-c698-4560-a1b5-e50f0ab5d688",
+                "target": "b6c39e8e-b656-4302-8e1d-e8b48dffe4ab",
+                "type": "Family",
+                "chapter": 7,
+                "description": ""
+            },
+            {
+                "id": "61163718-5a07-4606-8b88-629acd6f69fe",
+                "source": "2d42040a-c698-4560-a1b5-e50f0ab5d688",
+                "target": "3ccde488-e712-4e8f-b827-0211cbea9351",
+                "type": "Enemy",
+                "chapter": 11,
+                "description": ""
+            },
+            {
+                "id": "f8d7cf83-1a12-482c-8df6-39a0339da607",
+                "source": "2d42040a-c698-4560-a1b5-e50f0ab5d688",
+                "target": "6c7c9fa0-7d1d-4734-973a-f2fc58cec82e",
+                "type": "Romance",
+                "chapter": 18,
+                "description": ""
+            },
+            {
+                "id": "60f82e33-eb3f-43cc-825b-0b5ed15bda69",
+                "source": "6c7c9fa0-7d1d-4734-973a-f2fc58cec82e",
+                "target": "ea5997f2-874f-4482-84ae-34e3629aa31c",
+                "type": "Friend",
+                "chapter": 4,
+                "description": ""
+            },
+            {
+                "id": "ea96adae-85cc-4534-a8a4-3227daea906e",
+                "source": "6c7c9fa0-7d1d-4734-973a-f2fc58cec82e",
+                "target": "21ae4f43-fef6-4531-88d6-645a047bfbab",
+                "type": "Rival",
+                "chapter": 6,
+                "description": ""
+            },
+            {
+                "id": "b964ec2e-6dad-43a5-b934-1f5628e87044",
+                "source": "6c7c9fa0-7d1d-4734-973a-f2fc58cec82e",
+                "target": "3ccde488-e712-4e8f-b827-0211cbea9351",
+                "type": "Enemy",
+                "chapter": 11,
+                "description": ""
+            },
+            {
+                "id": "66a46835-7241-45ee-8510-2b00dbc09816",
+                "source": "b6c39e8e-b656-4302-8e1d-e8b48dffe4ab",
+                "target": "ea5997f2-874f-4482-84ae-34e3629aa31c",
+                "type": "Mentor",
+                "chapter": 8,
+                "description": ""
+            },
+            {
+                "id": "d967b7b8-05b3-4802-b512-a2a5ff94584a",
+                "source": "21ae4f43-fef6-4531-88d6-645a047bfbab",
+                "target": "3ccde488-e712-4e8f-b827-0211cbea9351",
+                "type": "Ally",
+                "chapter": 13,
+                "description": ""
+            },
+            {
+                "id": "c7f36cea-e0c7-461b-9655-c345aaf10899",
+                "source": "21ae4f43-fef6-4531-88d6-645a047bfbab",
+                "target": "3ccde488-e712-4e8f-b827-0211cbea9351",
+                "type": "Enemy",
+                "chapter": 21,
+                "description": ""
+            }
+        ],
+        "events": [
+            {
+                "id": "dc9cd2c7-b7ac-4586-af14-19722d65624d",
+                "title": "The Royal Festival",
+                "chapter": 1,
+                "type": "Meeting",
+                "description": "Elara meets Rowan at the royal palace."
+            },
+            {
+                "id": "f4003a0c-4473-4f6d-be01-2b064530f1c2",
+                "title": "The Hidden Magic",
+                "chapter": 3,
+                "type": "Discovery",
+                "description": "Luna reveals Elara's magical abilities."
+            },
+            {
+                "id": "56a8c87b-73bf-443f-a897-50c5d4e999af",
+                "title": "A Royal Invitation",
+                "chapter": 5,
+                "type": "Meeting",
+                "description": "Prince Adrian arrives at the kingdom."
+            },
+            {
+                "id": "dd014b8b-753c-4104-99e1-7a746363f855",
+                "title": "The Queen's Secret",
+                "chapter": 7,
+                "type": "Discovery",
+                "description": "Elara discovers a mysterious royal letter."
+            },
+            {
+                "id": "6ab88811-13a4-4348-b43c-4b9314c73f5d",
+                "title": "The Dark Enemy",
+                "chapter": 10,
+                "type": "Other",
+                "description": "Lord Varyn threatens the kingdom."
+            },
+            {
+                "id": "bb8535ea-9d1d-4d8a-91e3-d5c4c5b0c2d2",
+                "title": "The Secret Alliance",
+                "chapter": 18,
+                "type": "Relationship Change",
+                "description": "Adrian secretly joins Varyn."
+            },
+            {
+                "id": "2d23f4fe-b334-4370-af71-2935dbecf9a7",
+                "title": "A Promise Under the Moon",
+                "chapter": 18,
+                "type": "Relationship Change",
+                "description": "Rowan reveals his feelings for Elara."
+            },
+            {
+                "id": "0a1d641e-44fa-4499-83f0-c170f482146c",
+                "title": "The Kingdom Reborn",
+                "chapter": 24,
+                "type": "Important Event",
+                "description": "Elara breaks the ancient curse."
+            }
+        ],
+        "cover_image": "data/story_covers/34ae56d5-74d9-49e1-a22f-49a568bfcce6.jpg"
+    },
+    {
+        "id": "080d866f-a75f-4d2a-980d-41581aaf9df5",
+        "title": "Beyond the Seasons",
+        "author": "Han Juwoo",
+        "genre": "Romance",
+        "description": "Two childhood friends meet again after years apart. As the seasons change, they discover forgotten memories, hidden feelings, and the true meaning of love.",
+        "media_type": "Drama",
+        "total_chapters": 16,
+        "current_progress": 16,
+        "characters": [],
+        "relationships": [],
+        "events": [],
+        "cover_image": "data/story_covers/180ea912-3dce-4c19-9a5a-eaa3d245a060.jpg"
+    },
+    {
+        "id": "5eea7c47-882d-4cd9-935f-0f3a887ab1cc",
+        "title": "The Last Memory",
+        "author": "Oliver Reed",
+        "genre": "Mystery",
+        "description": "A man wakes up without his memories and discovers a mysterious photograph. His search for the truth leads him into a dangerous conspiracy.",
+        "media_type": "Movie",
+        "total_chapters": 100,
+        "current_progress": 30,
+        "characters": [],
+        "relationships": [],
+        "events": [],
+        "cover_image": "data/story_covers/21e4908c-6704-48c7-9234-77e64fed2d13.jpg"
+    },
+    {
+        "id": "2cb98bd7-a104-4d9a-92f1-2a3c481b0a4e",
+        "title": "Echoes of Tomorrow",
+        "author": "Akira Mori",
+        "genre": "Other",
+        "description": "In a futuristic city controlled by artificial intelligence, a group of young rebels discovers a device that can change the future.",
+        "media_type": "Anime",
+        "total_chapters": 12,
+        "current_progress": 0,
+        "characters": [],
+        "relationships": [],
+        "events": [],
+        "cover_image": "data/story_covers/45147070-b9c0-44c6-9bb9-0c9fd7107e99.jpg"
+    },
+    {
+        "id": "fc273d37-581f-4391-83f0-d4febf945b74",
+        "title": "The Forgotten Garden",
+        "author": "Lily Chen",
+        "genre": "Adventure",
+        "description": "A young explorer discovers a magical garden hidden from the world, where every flower holds a forgotten memory.",
+        "media_type": "Manga / Webtoon",
+        "total_chapters": 30,
+        "current_progress": 15,
+        "characters": [],
+        "relationships": [],
+        "events": [],
+        "cover_image": "data/story_covers/1fd2b2fb-f805-4a2a-811b-e566fdd4458f.jpg"
+    }
+]

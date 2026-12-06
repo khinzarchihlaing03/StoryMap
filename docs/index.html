@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>StoryMap | Every story is connected.</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #ffffff;
+            color: #2D3A40;
+            line-height: 1.7;
+        }
+
+        h1, h2, h3 {
+            font-family: Georgia, serif;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            padding: 20px 8%;
+            border-bottom: 1px solid #DCE3E8;
+        }
+
+        .logo {
+            font-family: Georgia, serif;
+            font-size: 26px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: #657580;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        .hero {
+            background: #E5EBF0;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1 {
+            font-size: clamp(36px, 6vw, 60px);
+            line-height: 1.2;
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin: 20px auto;
+            color: #657580;
+            font-size: 18px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #6E8CA0;
+            color: white;
+            padding: 14px 25px;
+            margin: 8px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background: #506F83;
+        }
+
+        .secondary {
+            background: white;
+            color: #2D3A40;
+            border: 1px solid #B8C7D1;
+        }
+
+        .secondary:hover {
+            background: #F4F7FA;
+        }
+
+        section.content {
+            max-width: 1150px;
+            margin: auto;
+            padding: 65px 25px;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 32px;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .feature {
+            padding: 25px;
+            background: #F4F7FA;
+            border: 1px solid #DCE3E8;
+            border-radius: 12px;
+            text-align: left;
+        }
+
+        .feature p {
+            color: #657580;
+        }
+
+        .preview {
+            width: 100%;
+            border: 1px solid #DCE3E8;
+            border-radius: 12px;
+        }
+
+        .preview-grid {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        figure {
+            margin: 15px 0;
+        }
+
+        figcaption {
+            margin: 10px;
+            color: #657580;
+        }
+
+        footer {
+            background: #E5EBF0;
+            text-align: center;
+            padding: 30px;
+            color: #657580;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                justify-content: center;
+            }
+
+            .hero {
+                padding: 60px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">📚 StoryMap</div>
+
+        <nav>
+            <a href="#features">Features</a>
+            <a href="#preview">Preview</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+
+        <p>YOUR PERSONAL STORY COMPANION</p>
+
+        <h1>Every story is connected.</h1>
+
+        <p>
+            Organize your favorite stories, discover
+            character relationships, and explore every
+            chapter without unwanted spoilers.
+        </p>
+
+        <a class="button"
+           href="https://storymap-iknd.onrender.com/">
+            Launch StoryMap →
+        </a>
+
+        <a class="button secondary"
+           href="https://github.com/khinzarchihlaing03/StoryMap">
+            View on GitHub
+        </a>
+
+        <p style="font-size: 14px;">
+            Free · Open Source · MIT License
+        </p>
+
+    </section>
+
+    <section class="content" id="features">
+
+        <h2>Explore StoryMap</h2>
+
+        <div class="feature-grid">
+
+            <div class="feature">
+                <h3>📚 Story Library</h3>
+                <p>
+                    Manage books, dramas, movies,
+                    anime, manga, and webtoons.
+                </p>
+            </div>
+
+            <div class="feature">
+                <h3>🕸️ Character Map</h3>
+                <p>
+                    Visualize character relationships
+                    using interactive networks.
+                </p>
+            </div>
+
+            <div class="feature">
+                <h3>🛡️ Spoiler-free Mode</h3>
+                <p>
+                    Explore stories based on your
+                    reading or watching progress.
+                </p>
+            </div>
+
+            <div class="feature">
+                <h3>📅 Story Timeline</h3>
+                <p>
+                    Follow important events and
+                    relationship changes.
+                </p>
+            </div>
+
+            <div class="feature">
+                <h3>📝 Text Analyzer</h3>
+                <p>
+                    Detect known character mentions
+                    and possible connections.
+                </p>
+            </div>
+
+            <div class="feature">
+                <h3>📊 Statistics</h3>
+                <p>
+                    Understand character connections
+                    through interactive charts.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="content" id="preview">
+
+        <h2>Application Preview</h2>
+
+        <figure>
+            <img class="preview"
+                 src="images/dashboard.png"
+                 alt="StoryMap Dashboard">
+
+            <figcaption>Story Library Dashboard</figcaption>
+        </figure>
+
+        <div class="preview-grid">
+
+            <figure>
+                <img class="preview"
+                     src="images/character_map.png"
+                     alt="Character Map">
+
+                <figcaption>
+                    Interactive Character Map
+                </figcaption>
+            </figure>
+
+            <figure>
+                <img class="preview"
+                     src="images/statistics.png"
+                     alt="Story Statistics">
+
+                <figcaption>
+                    Story Statistics
+                </figcaption>
+            </figure>
+
+        </div>
+
+    </section>
+
+    <section class="content" id="about">
+
+        <h2>About StoryMap</h2>
+
+        <p>
+            StoryMap is an open-source application
+            developed using Python, Streamlit,
+            NetworkX, PyVis, Pandas, Plotly, and Pillow.
+        </p>
+
+        <p>
+            Developed by Nan Khin Zar Chi Hlaing
+            <br>
+            Seoul National University of
+            Science and Technology
+            <br>
+            Open Source Software Term Project — 2026
+        </p>
+
+        <a class="button"
+           href="https://storymap-iknd.onrender.com/">
+            Start Exploring →
+        </a>
+
+    </section>
+
+    <footer>
+        <p>StoryMap — Every story is connected.</p>
+        <p>© 2026 StoryMap · MIT License</p>
+        <p>Demo cover images and character portraits are AI-generated.</p>
+    </footer>
+
+</body>
+</html>
